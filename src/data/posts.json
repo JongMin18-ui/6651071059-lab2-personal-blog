@@ -1,0 +1,362 @@
+[
+  {
+    "id": 1,
+    "tag": "web",
+    "date": "2026-01-03",
+    "readMin": 3,
+    "views": 120,
+    "title": {
+      "en": "Why I stopped fighting CSS specificity",
+      "vi": "Vì sao tôi thôi vật lộn với độ ưu tiên CSS"
+    },
+    "excerpt": {
+      "en": "I used to fix every styling conflict by adding another selector. It worked until the stylesheet became a maze. This is what changed when I started keeping styles simpler and checking the cascade before reaching for !important.",
+      "vi": "Trước đây, mỗi lần CSS bị đè kiểu là tôi lại thêm một selector cho mạnh hơn. Cách đó có hiệu quả, cho đến khi stylesheet biến thành mê cung. Đây là những gì thay đổi khi tôi bắt đầu viết style gọn hơn và kiểm tra cascade trước khi nghĩ đến !important."
+    }
+  },
+  {
+    "id": 2,
+    "tag": "web",
+    "date": "2026-01-14",
+    "readMin": 8,
+    "views": 499,
+    "title": {
+      "en": "Tailwind after six months",
+      "vi": "Sáu tháng dùng Tailwind"
+    },
+    "excerpt": {
+      "en": "After using Tailwind on a few small projects, I have a better idea of where it helps and where it gets noisy. I look at the trade-offs, the habits that made it easier to work with, and the cases where plain CSS still feels right.",
+      "vi": "Sau vài dự án nhỏ với Tailwind, tôi hiểu rõ hơn lúc nào công cụ này thực sự hữu ích và lúc nào class bắt đầu trở nên rối mắt. Bài này nhìn lại những điểm được, chưa được và những trường hợp CSS thuần vẫn hợp lý hơn."
+    }
+  },
+  {
+    "id": 3,
+    "tag": "web",
+    "date": "2026-01-25",
+    "readMin": 4,
+    "views": 878,
+    "title": {
+      "en": "React state without a library",
+      "vi": "Quản lý state React không cần thư viện"
+    },
+    "excerpt": {
+      "en": "Not every state problem needs another dependency. I walk through the patterns I reach for first in a small React app, from local component state to sharing data between components without making the code harder to follow.",
+      "vi": "Không phải vấn đề state nào cũng cần cài thêm thư viện. Tôi ghi lại những cách mình thường thử trước trong một ứng dụng React nhỏ: từ state trong component đến chia sẻ dữ liệu giữa các component mà không làm code khó đọc hơn."
+    }
+  },
+  {
+    "id": 4,
+    "tag": "web",
+    "date": "2026-02-05",
+    "readMin": 9,
+    "views": 1257,
+    "title": {
+      "en": "A practical guide to React Router v6",
+      "vi": "Hướng dẫn thực tế React Router v6"
+    },
+    "excerpt": {
+      "en": "Routing made more sense to me when I stopped treating it as a list of URLs and started thinking about page structure. This guide covers the setup, nested routes, navigation, and a few mistakes I ran into while wiring pages together.",
+      "vi": "Tôi hiểu routing rõ hơn khi không còn xem nó đơn thuần là danh sách URL, mà là cách tổ chức cấu trúc trang. Bài viết đi qua phần cài đặt, nested routes, điều hướng và vài lỗi tôi từng gặp khi nối các trang lại với nhau."
+    }
+  },
+  {
+    "id": 5,
+    "tag": "web",
+    "date": "2026-02-16",
+    "readMin": 5,
+    "views": 1636,
+    "title": {
+      "en": "Making a modal keyboard friendly",
+      "vi": "Làm modal thân thiện với bàn phím"
+    },
+    "excerpt": {
+      "en": "A modal should not become a dead end for someone using a keyboard. I note the small details I check now: focus placement, tab order, Escape to close, and returning focus to the element that opened it.",
+      "vi": "Modal không nên trở thành ngõ cụt với người chỉ dùng bàn phím. Tôi ghi lại những chi tiết mình luôn kiểm tra: vị trí focus ban đầu, thứ tự Tab, phím Escape để đóng và trả focus về nút đã mở modal."
+    }
+  },
+  {
+    "id": 6,
+    "tag": "web",
+    "date": "2026-02-27",
+    "readMin": 10,
+    "views": 2015,
+    "title": {
+      "en": "Lighthouse scores that actually matter",
+      "vi": "Những điểm Lighthouse thật sự quan trọng"
+    },
+    "excerpt": {
+      "en": "A perfect score looks nice, but it is not the same as a site feeling fast. I look at the Lighthouse metrics I pay attention to, how I investigate a slow page, and why I prefer fixing real user-facing problems over chasing a number.",
+      "vi": "Điểm Lighthouse tuyệt đối nhìn rất thích, nhưng không đồng nghĩa website đem lại cảm giác nhanh. Tôi chia sẻ những chỉ số mình quan tâm, cách lần tìm nguyên nhân một trang tải chậm và lý do nên ưu tiên vấn đề người dùng thật sự cảm nhận thay vì chạy theo điểm số."
+    }
+  },
+  {
+    "id": 7,
+    "tag": "career",
+    "date": "2026-03-10",
+    "readMin": 6,
+    "views": 2394,
+    "title": {
+      "en": "My first internship interview",
+      "vi": "Buổi phỏng vấn thực tập đầu tiên"
+    },
+    "excerpt": {
+      "en": "I went into my first internship interview with more nerves than experience. Looking back, the useful lessons were not about giving perfect answers; they were about explaining what I had built, being honest about what I did not know, and asking clearer questions.",
+      "vi": "Lần đầu đi phỏng vấn thực tập, tôi hồi hộp nhiều hơn là có kinh nghiệm. Nhìn lại, điều đáng nhớ không phải cách trả lời thật hoàn hảo, mà là biết trình bày thứ mình đã làm, thành thật về phần chưa biết và chủ động hỏi những câu rõ ràng hơn."
+    }
+  },
+  {
+    "id": 8,
+    "tag": "career",
+    "date": "2026-03-21",
+    "readMin": 11,
+    "views": 373,
+    "title": {
+      "en": "Writing a CV with no experience",
+      "vi": "Viết CV khi chưa có kinh nghiệm"
+    },
+    "excerpt": {
+      "en": "When you have not had a formal job yet, coursework and small projects still tell a story. I share how I would describe those experiences clearly, show what I contributed, and avoid filling a CV with vague claims.",
+      "vi": "Khi chưa từng đi làm chính thức, bài tập môn học và dự án cá nhân vẫn có thể kể được câu chuyện của mình. Tôi chia sẻ cách mô tả chúng rõ ràng, làm nổi bật phần mình thực hiện và tránh những câu chung chung khó kiểm chứng."
+    }
+  },
+  {
+    "id": 9,
+    "tag": "career",
+    "date": "2026-04-01",
+    "readMin": 7,
+    "views": 752,
+    "title": {
+      "en": "What I learned from code review",
+      "vi": "Điều tôi học được từ code review"
+    },
+    "excerpt": {
+      "en": "Code review can feel personal when you are new to a team. I am learning to treat comments as a way to improve the code, not as a score of my ability. These are the review habits and questions that have helped me most.",
+      "vi": "Khi mới làm việc nhóm, code review đôi lúc dễ khiến mình nghĩ rằng người khác đang đánh giá năng lực của mình. Tôi đang học cách xem nhận xét là cơ hội cải thiện code, không phải điểm số cá nhân. Đây là những thói quen và câu hỏi hữu ích nhất với tôi."
+    }
+  },
+  {
+    "id": 10,
+    "tag": "career",
+    "date": "2026-04-12",
+    "readMin": 3,
+    "views": 1131,
+    "title": {
+      "en": "Choosing between frontend and backend",
+      "vi": "Chọn frontend hay backend"
+    },
+    "excerpt": {
+      "en": "I enjoy seeing an interface come together, but I also like understanding what happens behind it. Instead of picking a path based on hype, I compare the day-to-day work, the skills I enjoy practising, and a small experiment I can try before deciding.",
+      "vi": "Tôi thích cảm giác nhìn giao diện hoàn thiện, nhưng cũng tò mò về những gì diễn ra phía sau nó. Thay vì chọn hướng đi theo xu hướng, tôi thử so sánh công việc hằng ngày, kỹ năng mình thích rèn luyện và một bài thử nhỏ trước khi quyết định."
+    }
+  },
+  {
+    "id": 11,
+    "tag": "career",
+    "date": "2026-04-23",
+    "readMin": 8,
+    "views": 1510,
+    "title": {
+      "en": "Side projects that helped me get hired",
+      "vi": "Dự án cá nhân giúp tôi tiến gần hơn đến công việc"
+    },
+    "excerpt": {
+      "en": "A side project is more useful when it solves a clear problem and can be explained from start to finish. I look at what makes a project worth showing, how to document decisions, and why a finished small project can say more than a long feature list.",
+      "vi": "Dự án cá nhân có giá trị hơn khi giải quyết một vấn đề cụ thể và mình có thể giải thích từ đầu đến cuối. Tôi chia sẻ cách chọn dự án đáng đưa vào hồ sơ, ghi lại các quyết định và lý do một sản phẩm nhỏ hoàn thiện đôi khi thuyết phục hơn danh sách tính năng dài."
+    }
+  },
+  {
+    "id": 12,
+    "tag": "career",
+    "date": "2026-05-04",
+    "readMin": 4,
+    "views": 1889,
+    "title": {
+      "en": "Asking good questions in a team",
+      "vi": "Cách đặt câu hỏi tốt khi làm việc nhóm"
+    },
+    "excerpt": {
+      "en": "I used to wait too long before asking for help because I wanted to figure everything out alone. I am trying a better approach: show what I tried, point to the exact blocker, and ask one focused question so the team can move forward.",
+      "vi": "Trước đây tôi thường cố tự tìm lời giải quá lâu vì ngại hỏi người khác. Giờ tôi thử cách khác: nói rõ mình đã thử gì, đang mắc ở đâu và đặt một câu hỏi tập trung để cả nhóm có thể tiếp tục công việc."
+    }
+  },
+  {
+    "id": 13,
+    "tag": "life",
+    "date": "2026-05-15",
+    "readMin": 9,
+    "views": 2268,
+    "title": {
+      "en": "A week of studying without my phone",
+      "vi": "Một tuần học không dùng điện thoại"
+    },
+    "excerpt": {
+      "en": "I wanted to see whether putting my phone out of reach would make study sessions less fragmented. A week did not turn me into a productivity machine, but it showed me which moments trigger mindless checking and what helped me stay with one task longer.",
+      "vi": "Tôi thử để điện thoại xa tầm tay xem buổi học có bớt bị ngắt quãng không. Một tuần không biến tôi thành cỗ máy năng suất, nhưng giúp tôi nhận ra lúc nào mình dễ cầm điện thoại vô thức và điều gì giúp tập trung lâu hơn."
+    }
+  },
+  {
+    "id": 14,
+    "tag": "life",
+    "date": "2026-05-26",
+    "readMin": 5,
+    "views": 247,
+    "title": {
+      "en": "Coffee shops in Saigon for coding",
+      "vi": "Quán cà phê ở Sài Gòn để viết code"
+    },
+    "excerpt": {
+      "en": "A good coding spot is not just about pretty tables or good coffee. I pay attention to noise, sockets, seating, Wi-Fi, and whether I can stay focused without feeling like I am taking up a table for too long.",
+      "vi": "Một chỗ ngồi viết code ổn không chỉ nằm ở bàn đẹp hay cà phê ngon. Tôi để ý tiếng ồn, ổ cắm, ghế ngồi, Wi-Fi và cả cảm giác có thể tập trung mà không thấy mình chiếm bàn quá lâu."
+    }
+  },
+  {
+    "id": 15,
+    "tag": "life",
+    "date": "2026-06-06",
+    "readMin": 10,
+    "views": 626,
+    "title": {
+      "en": "How I plan a semester",
+      "vi": "Cách tôi lên kế hoạch cho một học kỳ"
+    },
+    "excerpt": {
+      "en": "My semester plan has to leave room for assignments that take longer than expected. I share the simple way I map deadlines, break larger tasks into weekly steps, and keep some breathing room instead of scheduling every hour.",
+      "vi": "Kế hoạch học kỳ của tôi cần có khoảng trống cho những bài tập lâu hơn dự kiến. Tôi chia sẻ cách ghi lại hạn nộp, tách việc lớn thành từng bước theo tuần và chừa thời gian dự phòng thay vì lên lịch kín từng giờ."
+    }
+  },
+  {
+    "id": 16,
+    "tag": "life",
+    "date": "2026-06-17",
+    "readMin": 6,
+    "views": 1005,
+    "title": {
+      "en": "Notes on staying consistent",
+      "vi": "Ghi chú về việc duy trì thói quen"
+    },
+    "excerpt": {
+      "en": "I have learned that consistency is usually less dramatic than motivation makes it sound. These are a few small adjustments that help me return to a task after missing a day, without turning one bad week into a reason to quit.",
+      "vi": "Tôi nhận ra duy trì thói quen thường bình thường hơn nhiều so với cảm giác hừng hực lúc mới bắt đầu. Đây là vài điều chỉnh nhỏ giúp tôi quay lại công việc sau một ngày bỏ lỡ, thay vì để một tuần không tốt trở thành lý do bỏ cuộc."
+    }
+  },
+  {
+    "id": 17,
+    "tag": "life",
+    "date": "2026-06-28",
+    "readMin": 11,
+    "views": 1384,
+    "title": {
+      "en": "Moving to a new city for university",
+      "vi": "Chuyển đến thành phố mới để học đại học"
+    },
+    "excerpt": {
+      "en": "Moving for university changes more than the address on your documents. I write about getting used to a new routine, learning to manage everyday expenses, finding places to study, and slowly making an unfamiliar city feel less unfamiliar.",
+      "vi": "Chuyển đến thành phố khác học đại học không chỉ là đổi địa chỉ trên giấy tờ. Tôi kể về việc làm quen nhịp sinh hoạt mới, tự quản lý chi tiêu, tìm chỗ học phù hợp và từng chút một khiến thành phố xa lạ trở nên thân thuộc hơn."
+    }
+  },
+  {
+    "id": 18,
+    "tag": "life",
+    "date": "2026-07-09",
+    "readMin": 7,
+    "views": 1763,
+    "title": {
+      "en": "Why I keep a paper notebook",
+      "vi": "Vì sao tôi vẫn dùng sổ giấy"
+    },
+    "excerpt": {
+      "en": "I use plenty of digital tools, but a paper notebook still has a place on my desk. It is useful when I want to sketch an idea quickly, organise a messy thought, or make a short plan without opening another tab.",
+      "vi": "Tôi dùng khá nhiều công cụ số, nhưng trên bàn vẫn luôn có một cuốn sổ giấy. Nó tiện khi cần phác nhanh một ý tưởng, sắp xếp suy nghĩ còn lộn xộn hoặc ghi kế hoạch ngắn mà không phải mở thêm một tab."
+    }
+  },
+  {
+    "id": 19,
+    "tag": "tools",
+    "date": "2026-07-20",
+    "readMin": 3,
+    "views": 2142,
+    "title": {
+      "en": "Git habits I wish I had earlier",
+      "vi": "Những thói quen Git tôi ước mình biết sớm hơn"
+    },
+    "excerpt": {
+      "en": "I used to treat Git as a place to upload code when I was done. Smaller commits, useful messages, and checking the diff before pushing have made it much easier to understand my own changes and work with other people.",
+      "vi": "Trước đây tôi xem Git chủ yếu là nơi đẩy code lên sau khi làm xong. Commit nhỏ, message có ý nghĩa và xem lại diff trước khi push giúp tôi hiểu thay đổi của chính mình cũng như phối hợp với người khác dễ hơn."
+    }
+  },
+  {
+    "id": 20,
+    "tag": "tools",
+    "date": "2026-07-31",
+    "readMin": 8,
+    "views": 121,
+    "title": {
+      "en": "My VS Code setup",
+      "vi": "Cách tôi thiết lập VS Code"
+    },
+    "excerpt": {
+      "en": "My editor setup is built around reducing friction, not collecting extensions. I go through the settings, shortcuts, and a few extensions I actually use, along with the things I removed because they added more noise than value.",
+      "vi": "Tôi thiết lập VS Code với mục tiêu giảm thao tác thừa, chứ không phải cài càng nhiều extension càng tốt. Bài này ghi lại những setting, phím tắt và tiện ích tôi thực sự dùng, cùng vài thứ đã gỡ vì gây rối nhiều hơn là giúp ích."
+    }
+  },
+  {
+    "id": 21,
+    "tag": "tools",
+    "date": "2026-08-11",
+    "readMin": 4,
+    "views": 500,
+    "title": {
+      "en": "Deploying to Vercel in ten minutes",
+      "vi": "Đưa dự án lên Vercel trong mười phút"
+    },
+    "excerpt": {
+      "en": "Getting a project onto the internet makes it much easier to share and test. I walk through the deployment flow I use with Vercel, the settings worth checking, and the common build issue I look for when a deployment fails.",
+      "vi": "Đưa dự án lên Internet giúp việc chia sẻ và kiểm thử thuận tiện hơn nhiều. Tôi ghi lại quy trình deploy bằng Vercel, những thiết lập cần kiểm tra và lỗi build thường xem đầu tiên khi triển khai thất bại."
+    }
+  },
+  {
+    "id": 22,
+    "tag": "tools",
+    "date": "2026-08-22",
+    "readMin": 9,
+    "views": 879,
+    "title": {
+      "en": "Testing utilities with Vitest",
+      "vi": "Kiểm thử các hàm tiện ích với Vitest"
+    },
+    "excerpt": {
+      "en": "Small utility functions are easy to overlook because they seem harmless. I show how I organise a few focused Vitest tests, choose useful edge cases, and keep test names clear enough to explain what broke when something fails.",
+      "vi": "Các hàm tiện ích nhỏ thường dễ bị bỏ qua vì nhìn có vẻ đơn giản. Tôi trình bày cách viết một số test Vitest tập trung, chọn tình huống biên đáng kiểm tra và đặt tên test đủ rõ để biết điều gì hỏng khi có lỗi."
+    }
+  },
+  {
+    "id": 23,
+    "tag": "tools",
+    "date": "2026-09-02",
+    "readMin": 5,
+    "views": 1258,
+    "title": {
+      "en": "Linting rules worth turning on",
+      "vi": "Những quy tắc lint đáng bật"
+    },
+    "excerpt": {
+      "en": "A linter is most helpful when its rules catch mistakes without turning every save into a fight. I share the checks I find useful, how I handle warnings, and why a smaller rule set that the team understands can be better than enabling everything.",
+      "vi": "Linter hữu ích nhất khi phát hiện lỗi mà không biến mỗi lần lưu file thành một cuộc tranh cãi. Tôi chia sẻ những rule đáng dùng, cách xử lý cảnh báo và lý do một bộ quy tắc gọn mà cả nhóm hiểu rõ đôi khi tốt hơn bật tất cả."
+    }
+  },
+  {
+    "id": 24,
+    "tag": "tools",
+    "date": "2026-09-13",
+    "readMin": 10,
+    "views": 1637,
+    "title": {
+      "en": "Keyboard shortcuts I use daily",
+      "vi": "Những phím tắt tôi dùng mỗi ngày"
+    },
+    "excerpt": {
+      "en": "I do not try to memorise every shortcut in my editor. These are the few I reach for often while navigating files, editing code, and using the terminal, plus how I practise them until they become automatic.",
+      "vi": "Tôi không cố ghi nhớ mọi phím tắt trong trình soạn thảo. Đây là những tổ hợp tôi dùng thường xuyên khi tìm file, chỉnh code và thao tác với terminal, cùng cách luyện để chúng dần thành phản xạ."
+    }
+  }
+]
